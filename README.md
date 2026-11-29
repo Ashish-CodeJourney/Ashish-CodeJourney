@@ -100,7 +100,7 @@ val ashish = Developer(
 
 <!--QUOTE:start-->
 ```javascript
-"Productize your perspective." - Jack Butcher
+"Adults are just children who earn money." - Kenneth Branagh
 ```
 <!--QUOTE:end-->
 
