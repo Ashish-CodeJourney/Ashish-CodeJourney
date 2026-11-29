@@ -100,7 +100,7 @@ val ashish = Developer(
 
 <!--QUOTE:start-->
 ```javascript
-"Adults are just children who earn money." - Kenneth Branagh
+"Don't be pushed around by the fears in your mind. Be led by the dreams in your heart." - Colin R. Davis
 ```
 <!--QUOTE:end-->
 
