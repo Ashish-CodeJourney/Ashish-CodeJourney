@@ -100,7 +100,7 @@ val ashish = Developer(
 
 <!--QUOTE:start-->
 ```javascript
-"Don't be pushed around by the fears in your mind. Be led by the dreams in your heart." - Colin R. Davis
+"Originality is the fine art of remembering what you hear but forgetting where you heard it." - Laurence J. Peter
 ```
 <!--QUOTE:end-->
 
