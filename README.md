@@ -100,7 +100,7 @@ val ashish = Developer(
 
 <!--QUOTE:start-->
 ```javascript
-"Originality is the fine art of remembering what you hear but forgetting where you heard it." - Laurence J. Peter
+"Simplicity is a difficult thing to achieve." - Charlie Chaplin
 ```
 <!--QUOTE:end-->
 
