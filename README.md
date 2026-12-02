@@ -60,10 +60,6 @@ val ashish = Developer(
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=Ashish-CodeJourney&theme=tokyonight&hide_border=true&background=0d1117)](https://git.io/streak-stats)
 
-<br/>
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Ashish-CodeJourney&theme=tokyo-night&hide_border=true&bg_color=0d1117)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
 </div>
 
 ---
