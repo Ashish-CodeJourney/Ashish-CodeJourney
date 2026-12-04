@@ -96,7 +96,7 @@ val ashish = Developer(
 
 <!--QUOTE:start-->
 ```javascript
-"Accessible for all."
+"Anything added dilutes everything else."
 ```
 <!--QUOTE:end-->
 
