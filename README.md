@@ -96,7 +96,7 @@ val ashish = Developer(
 
 <!--QUOTE:start-->
 ```javascript
-"Anything added dilutes everything else."
+"The ego wants comfort and certainty. The soul wants to live fully." - Maxime Lagace
 ```
 <!--QUOTE:end-->
 
