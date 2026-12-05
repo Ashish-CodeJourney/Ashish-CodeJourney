@@ -96,7 +96,7 @@ val ashish = Developer(
 
 <!--QUOTE:start-->
 ```javascript
-"The season of failure is the best time for sowing the seeds of success." - Paramahansa Yogananda
+"If you can't argue both sides, you can't argue." - Jack Butcher
 ```
 <!--QUOTE:end-->
 
