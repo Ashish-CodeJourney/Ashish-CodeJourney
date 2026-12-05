@@ -96,7 +96,7 @@ val ashish = Developer(
 
 <!--QUOTE:start-->
 ```javascript
-"The ego wants comfort and certainty. The soul wants to live fully." - Maxime Lagace
+"The season of failure is the best time for sowing the seeds of success." - Paramahansa Yogananda
 ```
 <!--QUOTE:end-->
 
