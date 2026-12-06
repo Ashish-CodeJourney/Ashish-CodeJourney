@@ -96,7 +96,7 @@ val ashish = Developer(
 
 <!--QUOTE:start-->
 ```javascript
-"If you can't argue both sides, you can't argue." - Jack Butcher
+"To do great work one must be very idle as well as very industrious." - Samuel Butler
 ```
 <!--QUOTE:end-->
 
