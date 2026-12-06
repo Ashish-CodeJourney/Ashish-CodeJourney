@@ -96,7 +96,7 @@ val ashish = Developer(
 
 <!--QUOTE:start-->
 ```javascript
-"To do great work one must be very idle as well as very industrious." - Samuel Butler
+"When you are tempted to give up, your breakthrough is probably just around the corner." - Joyce Meyer
 ```
 <!--QUOTE:end-->
 
