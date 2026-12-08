@@ -96,7 +96,7 @@ val ashish = Developer(
 
 <!--QUOTE:start-->
 ```javascript
-"It's not fully shipped until it's fast."
+"Avoid administrative distraction."
 ```
 <!--QUOTE:end-->
 
