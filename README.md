@@ -96,7 +96,7 @@ val ashish = Developer(
 
 <!--QUOTE:start-->
 ```javascript
-"Avoid administrative distraction."
+"Your very silence shows you agree." - Euripides
 ```
 <!--QUOTE:end-->
 
