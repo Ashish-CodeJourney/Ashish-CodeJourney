@@ -1,96 +1,98 @@
-<div align="center">
+<!-- Headline -->
+<h1 align="center">Hi, I'm Ashish 👋</h1>
+<h3 align="center">Software Craftsperson | Open Source Contributor | Aspiring Developer Advocate</h3>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6A5ACD&height=120&section=header&text=Ashish%20Vaghela&fontSize=42&fontColor=ffffff&fontAlignY=65&desc=Software%20Craftsperson&descSize=16&descAlignY=85&descColor=c8c0f0" width="100%"/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1000&color=6A5ACD&center=true&vCenter=true&width=500&lines=Test-Driven+Development+%E2%80%94+not+just+a+practice%2C+a+mindset;Clean+code+is+not+written%2C+it+is+refactored;Currently+%40+Nelkinda+Software+Craft;MDN+Web+Docs+contributor)](https://linkedin.com/in/ashish-codejourney)
-
-![Terminal](/assets/terminal.svg)
-
-<br/>
-
-[![Twitter](https://img.shields.io/badge/-@ashishvaghelaa_-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://twitter.com/ashishvaghelaa)
-[![LinkedIn](https://img.shields.io/badge/-ashish--codejourney-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ashish-codejourney)
-[![Website](https://img.shields.io/badge/-https://ashishvaghela.in-6A5ACD?style=flat-square&logo=vercel&logoColor=white)](https://ashishvaghela.in/)
-[![Email](https://img.shields.io/badge/-vaghelaashish111@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vaghelaashish111@gmail.com)
-
-</div>
+<p align="center">
+  I build software, contribute to open source, and share what I learn with developer communities.
+</p>
 
 ---
 
-## 👨‍💻 About
+## 👨‍💻 About Me
 
-```kotlin
-val ashish = Developer(
-    role     = "Software Craftsperson @ Nelkinda Software Craft",
-    focus    = listOf("TDD", "Clean Code", "Software Craftsmanship"),
-    stack    = listOf("Java", "Kotlin", "Spring Boot", "JavaScript", "Python"),
-    learning = listOf("Spring Boot", "MongoDB"),
-    mantra   = "Make it work → Make it right → Make it fast"
-)
-```
+I'm a Software Craftsperson with 2+ years of experience building software, exploring developer tools, and contributing to open source.
 
----
+I enjoy working at the intersection of **software engineering, open source, and developer communities**.
 
-## 🛠️ Tech Stack
+- 🔭 Building reliable software and developer-focused tools.
+- 🌱 Exploring Developer Advocacy, technical storytelling, and developer education.
+- 🤝 Contributing to projects across the open-source ecosystem.
+- 🎤 Speaking at meetups and sharing technical knowledge with the community.
+- ✍️ Writing technical blogs at [ashishvaghela.in](https://ashishvaghela.in/technical/).
+- 💬 Interested in software craftsmanship, observability, Kotlin, Java, and open source.
 
-**Languages**
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-**Frontend**
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-
-**Backend & Tools**
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+I believe good technology becomes even more valuable when developers can understand it, use it, and contribute to it.
 
 ---
 
-## 📊 GitHub Stats
+## 🌍 Open Source Contributions
 
-<div align="center">
+I contribute to open-source projects to improve developer experiences, documentation, reliability, and tooling.
 
-<br/>
+| Project | Contribution |
+| --- | --- |
+[ OpenTelemetry Collector Contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib) | Merged pull requests to the CNCF observability framework |
+| [JobRunr](https://github.com/jobrunr/jobrunr) | Merged contributions to a JVM background job library |
+| [MDN Web Docs](https://github.com/mdn/content) | Merged documentation contributions |
+| [Zod](https://github.com/colinhacks/zod) | Contribution: [#6473](https://github.com/colinhacks/zod/pull/6473) |
+| [WireMock](https://github.com/wiremock/wiremock) | Merged contributions to an API mocking library |
+| [Akash Network](https://github.com/akash-network) | Website and Awesome Akash contributions |
+| [Reqcover](https://github.com/ashish-codejourney) | Core contributor and maintainer to a JVM requirements coverage tool |
+| [AceUnit](https://github.com/ashish-codejourney) | Core contributor to a C testing framework |
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=Ashish-CodeJourney&theme=tokyonight&hide_border=true&background=0d1117)](https://git.io/streak-stats)
-
-</div>
-
----
-
-## 🏆 Certifications
-
-<div align="center">
-
-<a href="https://www.credly.com/badges/c203200e-ba86-49c2-801a-65b503dcb69d/public_url">
-  <img src="https://images.credly.com/size/340x340/images/e3541a0c-dd4a-4820-8052-5001006efc85/blob" width="90" title="View credential"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://ti-user-certificates.s3.amazonaws.com/ae62dcd7-abdc-4e90-a570-83eccba49043/5819416a-0b3c-4e22-8dfb-220ccdf644ac-ashish-vaghela-9cf8fc50-58af-4735-9058-32bfdd9097b3-certificate.pdf">
-  <img src="https://images.credly.com/images/6096167c-91fd-4e74-bc85-d2100672fef7/image.png" width="90" title="View credential"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://dpeuniversity.gradle.com/app/certificate/ce3034e4-633b-44f4-ae8e-434feb0cafc5">
-  <img src="https://ashishcodejourney.vercel.app/assets/GradleCertificate-599a5WfV.png" width="90" title="View credential"/>
-</a>
-
-</div>
 
 ---
 
-## 🌱 Notable Contributions
+## 🛠️ Projects & Developer Tools
 
-- 📖 [MDN Web Docs](https://github.com/mdn/content/pulls?q=is%3Apr+is%3Amerged+author%3AAshish-CodeJourney) — Active contributor to web documentation
-- 🏅 Open source & Hacktoberfest participant
+### [satteri-plugins](https://satteri-plugins.js.org/)
+A collection of plugins bringing popular remark and rehype Markdown/MDX functionality to Sätteri, Astro 7's Rust-based Markdown engine.
+
+- Creator and maintainer.
+- 10,000+ weekly npm downloads.
+
+### [Aether Gateway](https://ashish-codejourney.github.io/aether-gateway/)
+A self-hosted LLM gateway with multi-provider routing, failover, circuit breakers, semantic caching, and rate limiting.
+
+### [Present](https://ashish-codejourney.github.io/Present/)
+A privacy-first Android application built with Kotlin Multiplatform to help users reduce short-form video scrolling.
+
 ---
 
-<div align="center">
+## 🎤 Community & Developer Advocacy
+
+I enjoy helping developers connect, learn, and contribute to technology communities. Developer Advocacy is a direction I want to grow into professionally.
+
+- **Open Source Weekend** — Core Team member, contributing to community initiatives, the community portal, and developer engagement.
+- **WeDoTDD** — Maintainer, helping promote test-driven development and software craftsmanship.
+- **Java User Group Gujarat** — Speaker on "Jugaad vs JFR: What your open source libraries are really costing you."
+- **Community Volunteering** — Volunteered at Google DevFest, Open Source Day, Open Source Summit by the Linux Foundation, and multiple hackathons.
+- **Technical Writing** — Regularly write about software engineering, open source, and things I learn.
+- **Developer Engagement** — Interested in technical talks, workshops, documentation, mentoring, and making complex technologies approachable.
+
+I want to help developers not only discover technologies, but also understand them deeply and become active contributors to the communities around them.
+
+---
+
+## 🧰 Tech Stack
+
+<!-- Keep your existing technology badges here -->
+
+Java · Kotlin · JavaScript · TypeScript · Spring Boot · Quarkus · React · Node.js  
+Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
+
+---
+
+## 💡 What I Care About
+
+- Software Craftsmanship
+- Open Source Sustainability
+- Developer Experience
+- Technical Education & Advocacy
+- Test-Driven Development
+- Observability & Reliability
+- Community Building
+
 
 ### 💭 Wisdom
 
