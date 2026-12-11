@@ -96,7 +96,7 @@ val ashish = Developer(
 
 <!--QUOTE:start-->
 ```javascript
-"Favor focus over features."
+"Design for failure."
 ```
 <!--QUOTE:end-->
 
