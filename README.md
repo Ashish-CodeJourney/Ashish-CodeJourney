@@ -29,17 +29,31 @@ I believe good technology becomes even more valuable when developers can underst
 
 I contribute to open-source projects to improve developer experiences, documentation, reliability, and tooling.
 
-| Project | Contribution |
-| --- | --- |
-[ OpenTelemetry Collector Contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib) | Merged pull requests to the CNCF observability framework |
-| [JobRunr](https://github.com/jobrunr/jobrunr) | Merged contributions to a JVM background job library |
-| [MDN Web Docs](https://github.com/mdn/content) | Merged documentation contributions |
-| [Zod](https://github.com/colinhacks/zod) | Contribution: [#6473](https://github.com/colinhacks/zod/pull/6473) |
-| [WireMock](https://github.com/wiremock/wiremock) | Merged contributions to an API mocking library |
-| [Akash Network](https://github.com/akash-network) | Website and Awesome Akash contributions |
-| [Reqcover](https://github.com/ashish-codejourney) | Core contributor and maintainer to a JVM requirements coverage tool |
-| [AceUnit](https://github.com/ashish-codejourney) | Core contributor to a C testing framework |
+### Core contributor
 
+| Project | Role |
+| --- | --- |
+| [ReqCover](https://reqcover.dev) | Core contributor and maintainer · requirements coverage for JVM tests that fails the build when coverage drops |
+| [AceUnit](https://aceunit.org) | Core contributor · C89–C23 unit test framework for firmware, drivers, and other constrained environments |
+
+### Pull requests merged upstream
+
+| Project | Highlights |
+| --- | --- |
+| [ExternalDNS](https://github.com/kubernetes-sigs/external-dns) · Kubernetes SIG | #7037 Support ELB alias records in the AWS European Sovereign Cloud<br>[All my merged PRs →](https://github.com/kubernetes-sigs/external-dns/pulls?q=is%3Apr+is%3Amerged+author%3AAshish-CodeJourney) |
+| [JobRunr](https://github.com/jobrunr/jobrunr) · JVM background jobs | #1646 Stop retryOnException from spinning when the thread is interrupted<br>#1645 Key parsed SQL statement cache by statement text instead of hashCode<br>#1650 Use resolved id for annotation-based recurring jobs in Quarkus<br>#1658 Close the dashboard SSE connection when the limit is exceeded<br>#1634 Reject combining scheduleAt and scheduleIn on JobBuilder<br>[All my merged PRs →](https://github.com/jobrunr/jobrunr/pulls?q=is%3Apr+is%3Amerged+author%3AAshish-CodeJourney) |
+| [Zod](https://github.com/colinhacks/zod) · TypeScript schema validation | #6473 Add a Gujarati (gu) locale<br>[All my merged PRs →](https://github.com/colinhacks/zod/pulls?q=is%3Apr+is%3Amerged+author%3AAshish-CodeJourney) |
+| [MDN Web Docs](https://github.com/mdn/content) | #46832 Mention the top-level self-fetch exception to storage partitioning for blob: URLs<br>#45010 Document the headingoffset and headingreset global attributes<br>#44557 Correct the \q{} disjunction-order example in Character class<br>#44963 Remove the stale flex-basis 0% vs 0 warning on the flex page<br>[All my merged PRs →](https://github.com/mdn/content/pulls?q=is%3Apr+is%3Amerged+author%3AAshish-CodeJourney) |
+| [Akash Network](https://github.com/akash-network) · decentralised cloud | awesome-akash#692 Add a Supabase deployment example<br>awesome-akash#702 Add an Unsloth AI deployment example<br>#871 Update Apps on Akash with the latest awesome-akash list<br>All my merged PRs: [website](https://github.com/akash-network/website/pulls?q=is%3Apr+is%3Amerged+author%3AAshish-CodeJourney) · [awesome-akash](https://github.com/akash-network/awesome-akash/pulls?q=is%3Apr+is%3Amerged+author%3AAshish-CodeJourney) |
+| [OpenTelemetry Collector Contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib) · CNCF | #53723 Update links to the archived OTEPs repository<br>[All my merged PRs →](https://github.com/open-telemetry/opentelemetry-collector-contrib/pulls?q=is%3Apr+is%3Amerged+author%3AAshish-CodeJourney) |
+
+### 🔐 Security research
+
+| Project | Advisory |
+| --- | --- |
+| [JobRunr](https://github.com/jobrunr/jobrunr) | [GHSA-fm36-5jx4-vwhf](https://github.com/jobrunr/jobrunr/security/advisories/GHSA-fm36-5jx4-vwhf) · Moderate (CVSS 6.5) · path traversal in the dashboard exposed classpath secrets; reported privately, fixed in 9.0.5 |
+
+More on [ashishvaghela.in/oss](https://ashishvaghela.in/oss/).
 
 ---
 
