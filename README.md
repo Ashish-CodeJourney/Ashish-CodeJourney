@@ -98,7 +98,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"Design for failure."
+"Encourage flow."
 ```
 <!--QUOTE:end-->
 
