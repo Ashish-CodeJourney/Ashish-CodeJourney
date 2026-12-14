@@ -112,7 +112,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"If you only knew the magnificence of the 3, 6, and 9, then you would have a key to the universe." - Nikola Tesla
+"The best way to find yourself is to lose yourself in the service of others." - Mahatma Gandhi
 ```
 <!--QUOTE:end-->
 
