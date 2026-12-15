@@ -113,7 +113,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"The best way to find yourself is to lose yourself in the service of others." - Mahatma Gandhi
+"Being in a good frame of mind helps keep one in the picture of health." - Unknown
 ```
 <!--QUOTE:end-->
 
