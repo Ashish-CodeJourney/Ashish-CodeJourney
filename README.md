@@ -113,7 +113,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"The difference between winning and losing is most often not quitting." - Walt Disney
+"One mistake does not have to rule a person's entire life." - Joyce Meyer
 ```
 <!--QUOTE:end-->
 
