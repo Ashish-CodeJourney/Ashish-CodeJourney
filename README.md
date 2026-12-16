@@ -113,7 +113,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"Being in a good frame of mind helps keep one in the picture of health." - Unknown
+"The difference between winning and losing is most often not quitting." - Walt Disney
 ```
 <!--QUOTE:end-->
 
