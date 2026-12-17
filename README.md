@@ -113,7 +113,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"Disobedience is the true foundation of liberty. The obedient must be slaves." - Henry David Thoreau
+"You are not stuck where you are unless you decide to be." - Wayne Dyer
 ```
 <!--QUOTE:end-->
 
