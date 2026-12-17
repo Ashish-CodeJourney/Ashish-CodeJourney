@@ -113,7 +113,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"One mistake does not have to rule a person's entire life." - Joyce Meyer
+"Disobedience is the true foundation of liberty. The obedient must be slaves." - Henry David Thoreau
 ```
 <!--QUOTE:end-->
 
