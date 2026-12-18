@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"People become attached to their burdens sometimes more than the burdens are attached to them." - George Bernard Shaw
+"Be confident, not certain." - Eleanor Roosevelt
 ```
 <!--QUOTE:end-->
 
