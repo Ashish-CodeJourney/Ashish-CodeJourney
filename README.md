@@ -113,7 +113,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"You are not stuck where you are unless you decide to be." - Wayne Dyer
+"People become attached to their burdens sometimes more than the burdens are attached to them." - George Bernard Shaw
 ```
 <!--QUOTE:end-->
 
