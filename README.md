@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"Be confident, not certain." - Eleanor Roosevelt
+"Anyone who reads a book with a sense of obligation does not understand the art of reading." - Lin Yutang
 ```
 <!--QUOTE:end-->
 
