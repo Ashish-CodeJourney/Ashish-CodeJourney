@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"Anyone who reads a book with a sense of obligation does not understand the art of reading." - Lin Yutang
+"You are free, and that is why you are lost." - Franz Kafka
 ```
 <!--QUOTE:end-->
 
