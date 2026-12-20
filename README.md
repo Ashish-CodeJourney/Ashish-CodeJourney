@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"You are free, and that is why you are lost." - Franz Kafka
+"Don't spend time beating on a wall, hoping to transform it into a door." - Coco Chanel
 ```
 <!--QUOTE:end-->
 
