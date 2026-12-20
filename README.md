@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"Don't spend time beating on a wall, hoping to transform it into a door." - Coco Chanel
+"Too much sanity may be madness and the maddest of all, to see life as it is and not as it should be." - Miguel de Cervantes
 ```
 <!--QUOTE:end-->
 
