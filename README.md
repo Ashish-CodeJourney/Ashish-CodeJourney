@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"Too much sanity may be madness and the maddest of all, to see life as it is and not as it should be." - Miguel de Cervantes
+"The constant assertion of belief is an indication of fear." - Jiddu Krishnamurti
 ```
 <!--QUOTE:end-->
 
