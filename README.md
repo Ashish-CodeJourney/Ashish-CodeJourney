@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"The constant assertion of belief is an indication of fear." - Jiddu Krishnamurti
+"A tiger doesn't lose sleep over the opinion of sheep." - Shahir Zag
 ```
 <!--QUOTE:end-->
 
