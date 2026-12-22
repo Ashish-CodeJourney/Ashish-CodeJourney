@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"The eyes of others our prisons; their thoughts our cages." - Virginia Woolf
+"You cannot swim for new horizons until you have courage to lose sight of the shore." - William Faulkner
 ```
 <!--QUOTE:end-->
 
