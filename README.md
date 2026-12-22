@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"A tiger doesn't lose sleep over the opinion of sheep." - Shahir Zag
+"The eyes of others our prisons; their thoughts our cages." - Virginia Woolf
 ```
 <!--QUOTE:end-->
 
