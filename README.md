@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"You cannot swim for new horizons until you have courage to lose sight of the shore." - William Faulkner
+"If you think adventure is dangerous, try routine; it is lethal." - Paulo Coelho
 ```
 <!--QUOTE:end-->
 
