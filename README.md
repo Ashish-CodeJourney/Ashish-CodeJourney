@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"If you think adventure is dangerous, try routine; it is lethal." - Paulo Coelho
+"A man that flies from his fear may find that he has only taken a short cut to meet it." - J.R.R. Tolkien
 ```
 <!--QUOTE:end-->
 
