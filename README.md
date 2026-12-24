@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"Enjoy life. There's plenty of time to be dead." - Hans Christian Andersen
+"It's not fully shipped until it's fast."
 ```
 <!--QUOTE:end-->
 
