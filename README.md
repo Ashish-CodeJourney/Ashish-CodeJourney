@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"A man that flies from his fear may find that he has only taken a short cut to meet it." - J.R.R. Tolkien
+"Enjoy life. There's plenty of time to be dead." - Hans Christian Andersen
 ```
 <!--QUOTE:end-->
 
