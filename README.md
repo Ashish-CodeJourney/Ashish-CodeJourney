@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"It's not fully shipped until it's fast."
+"The more something scares you, the more you should do it." - Mark Manson
 ```
 <!--QUOTE:end-->
 
