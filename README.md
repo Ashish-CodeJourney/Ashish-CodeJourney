@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"The more something scares you, the more you should do it." - Mark Manson
+"You are the average of the five people you spend the most time with." - Jim Rohn
 ```
 <!--QUOTE:end-->
 
