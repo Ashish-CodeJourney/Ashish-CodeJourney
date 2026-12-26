@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"You are the average of the five people you spend the most time with." - Jim Rohn
+"Every man desires to live long, but no man wishes to be old." - Jonathan Swift
 ```
 <!--QUOTE:end-->
 
