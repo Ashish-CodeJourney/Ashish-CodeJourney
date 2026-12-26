@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"Every man desires to live long, but no man wishes to be old." - Jonathan Swift
+"To be haunted by past failures or satisfied with past successes is to arrest forward motion." - Conrad Hilton
 ```
 <!--QUOTE:end-->
 
