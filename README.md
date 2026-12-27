@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"Happiness is the meaning and the purpose of life, the whole aim and end of human existence." - Aristotle
+"The real art in learning takes place as we move beyond proficiency, when our work becomes an expression of our essence." - Josh Waitzkin
 ```
 <!--QUOTE:end-->
 
