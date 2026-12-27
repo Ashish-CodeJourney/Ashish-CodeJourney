@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"To be haunted by past failures or satisfied with past successes is to arrest forward motion." - Conrad Hilton
+"Happiness is the meaning and the purpose of life, the whole aim and end of human existence." - Aristotle
 ```
 <!--QUOTE:end-->
 
