@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"The real art in learning takes place as we move beyond proficiency, when our work becomes an expression of our essence." - Josh Waitzkin
+"When something is important enough, you do it even if the odds are not in your favor." - Elon Musk
 ```
 <!--QUOTE:end-->
 
