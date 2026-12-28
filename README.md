@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"When something is important enough, you do it even if the odds are not in your favor." - Elon Musk
+"Make improvements, not excuses. Seek respect, not attention." - Roy T. Bennett
 ```
 <!--QUOTE:end-->
 
