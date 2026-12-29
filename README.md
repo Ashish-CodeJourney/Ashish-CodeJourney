@@ -42,7 +42,7 @@ I contribute to open-source projects to improve developer experiences, documenta
 | --- | --- |
 | [ExternalDNS](https://github.com/kubernetes-sigs/external-dns) · Kubernetes SIG | #7037 Support ELB alias records in the AWS European Sovereign Cloud<br> #7054 Reject EncryptText nonces that are not 12 byte<br> #7065 Hide README front matter from GitHub via MkDocs hook<br> [All my merged PRs →](https://github.com/kubernetes-sigs/external-dns/pulls?q=is%3Apr+is%3Amerged+author%3AAshish-CodeJourney) |
 | [Argo CD](https://github.com/argoproj/argo-cd) · CNCF GitOps for Kubernetes | #31780 Do not require a kubeconfig for rbac can/validate with --policy-file<br>  #31781 Log the git directory list only at debug level<br>[All my merged PRs →](https://github.com/argoproj/argo-cd/pulls?q=is%3Apr+is%3Amerged+author%3AAshish-CodeJourney) |
-| [OpenTelemetry Collector Contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib) · CNCF | #53723 Update links to the archived OTEPs repository<br>[All my merged PRs →](https://github.com/open-telemetry/opentelemetry-collector-contrib/pulls?q=is%3Apr+is%3Amerged+author%3AAshish-CodeJourney) |
+| [OpenTelemetry Collector Contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib) · CNCF | #53723 Update links to the archived OTEPs repository<br>#53727 Retry on transport errors such as EOF instead of dropping data<br>[All my merged PRs →](https://github.com/open-telemetry/opentelemetry-collector-contrib/pulls?q=is%3Apr+is%3Amerged+author%3AAshish-CodeJourney) |
 | [JobRunr](https://github.com/jobrunr/jobrunr) · JVM background jobs | #1646 Stop retryOnException from spinning when the thread is interrupted<br>#1645 Key parsed SQL statement cache by statement text instead of hashCode<br>#1650 Use resolved id for annotation-based recurring jobs in Quarkus<br>#1658 Close the dashboard SSE connection when the limit is exceeded<br>#1634 Reject combining scheduleAt and scheduleIn on JobBuilder<br>[All my merged PRs →](https://github.com/jobrunr/jobrunr/pulls?q=is%3Apr+is%3Amerged+author%3AAshish-CodeJourney) |
 | [WireMock](https://github.com/wiremock/wiremock) · API mocking | [`f18bb51`](https://github.com/wiremock/wiremock/commit/f18bb517621bbcdbc93aa3d928f127f049fcdd2f) Contribution merged upstream (cherry-picked from [#3731](https://github.com/wiremock/wiremock/pull/3731)) |
 | [MDN Web Docs](https://github.com/mdn/content) | #46832 Mention the top-level self-fetch exception to storage partitioning for blob: URLs<br>#45010 Document the headingoffset and headingreset global attributes<br>#44557 Correct the \q{} disjunction-order example in Character class<br>#44963 Remove the stale flex-basis 0% vs 0 warning on the flex page<br>[All my merged PRs →](https://github.com/mdn/content/pulls?q=is%3Apr+is%3Amerged+author%3AAshish-CodeJourney) |
@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"Words can only have a positive effect on others if and when they are ready to listen." - Christopher Reeve
+"Make improvements, not excuses. Seek respect, not attention." - Roy T. Bennett
 ```
 <!--QUOTE:end-->
 
