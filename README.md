@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"Make improvements, not excuses. Seek respect, not attention." - Roy T. Bennett
+"Words can only have a positive effect on others if and when they are ready to listen." - Christopher Reeve
 ```
 <!--QUOTE:end-->
 
