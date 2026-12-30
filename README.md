@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"Don't spend time beating on a wall, hoping to transform it into a door." - Coco Chanel
+"There is no fear for one whose mind is not filled with desires." - Buddha
 ```
 <!--QUOTE:end-->
 
