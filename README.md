@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"There is no fear for one whose mind is not filled with desires." - Buddha
+"Every act of creation is first an act of destruction." - Pablo Picasso
 ```
 <!--QUOTE:end-->
 
