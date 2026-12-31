@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"Every act of creation is first an act of destruction." - Pablo Picasso
+"The biggest risk is not taking any risk. In a world that's changing quickly, the only strategy that is guaranteed to fail is not taking risks." - Colin R. Davis
 ```
 <!--QUOTE:end-->
 
