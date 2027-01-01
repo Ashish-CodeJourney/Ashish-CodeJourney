@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"Failure is the key to success; each mistake teaches us something." - Morihei Ueshiba
+"Those who realize their folly are not true fools." - Zhuangzi
 ```
 <!--QUOTE:end-->
 
