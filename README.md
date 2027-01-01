@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"The most courageous act is still to think for yourself. Aloud." - Coco Chanel
+"Failure is the key to success; each mistake teaches us something." - Morihei Ueshiba
 ```
 <!--QUOTE:end-->
 
