@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"It's better to stand by someone's side than by yourself." - Jack London
+"Management is doing things right; leadership is doing the right things." - Peter Drucker
 ```
 <!--QUOTE:end-->
 
