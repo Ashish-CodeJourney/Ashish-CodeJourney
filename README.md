@@ -114,7 +114,7 @@ Docker · Kubernetes · Linux · GitHub Actions · PostgreSQL · MongoDB
 
 <!--QUOTE:start-->
 ```javascript
-"Those who realize their folly are not true fools." - Zhuangzi
+"It's better to stand by someone's side than by yourself." - Jack London
 ```
 <!--QUOTE:end-->
 
